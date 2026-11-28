@@ -1,0 +1,175 @@
+/* ==========================================================================
+   AIRWISE 360 — Architectural Bento HUD Design Tokens
+   Inspired by Ref 1 (Deep Teal Cutout Bento) & Ref 2 (Editorial Orbital HUD)
+   8px spacing grid · Light & Dark Mode · AQI-reactive ambient accents
+   ========================================================================== */
+
+:root {
+  /* ── 8px Spacing Grid ── */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* ── Typography ── */
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  /* ── Radii ── */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-2xl: 28px;
+  --radius-pill: 999px;
+
+  /* ── Light Mode (Ref 1: Sunlit Mist + Deep Forest-Teal Bento + Crisp Mint-White Cutouts) ── */
+  --bg-canvas: #dfeae8;
+  --bg-canvas-accent: rgba(8, 54, 58, 0.08);
+  --bento-frame: #08363a;
+  --bento-frame-alt: #0c454a;
+  --bento-frame-border: rgba(255, 255, 255, 0.14);
+  --bento-frame-text: #f3f9f8;
+  --bento-frame-muted: #9ec3c1;
+
+  --surface-card: #f5f9f8;
+  --surface-elevated: #ffffff;
+  --surface-tint: #e8f1ef;
+  --surface-glass: rgba(245, 249, 248, 0.84);
+  --surface-glass-border: rgba(8, 54, 58, 0.14);
+
+  --text-primary: #072629;
+  --text-secondary: #345457;
+  --text-tertiary: #5d7b7e;
+  --text-inverse: #f4faf9;
+
+  --border-subtle: rgba(8, 54, 58, 0.12);
+  --border-strong: rgba(8, 54, 58, 0.24);
+  --wireframe-light: rgba(255, 255, 255, 0.18);
+  --wireframe-dark: rgba(8, 54, 58, 0.14);
+
+  --accent-primary: #08363a;
+  --accent-secondary: #0f766e;
+  --accent-glow: #14b8a6;
+
+  --shadow-bento: 0 18px 40px -18px rgba(7, 38, 41, 0.24), 0 4px 12px rgba(7, 38, 41, 0.08);
+  --shadow-cutout: 0 10px 28px -10px rgba(7, 38, 41, 0.18), 0 2px 6px rgba(7, 38, 41, 0.06);
+  --shadow-sm: 0 2px 6px rgba(7, 38, 41, 0.06);
+
+  /* ── AQI Semantic Scale (CPCB / US EPA, WCAG AA contrast) ── */
+  --aqi-good-bg: #dcfce7;
+  --aqi-good-fg: #14532d;
+  --aqi-good-border: #86efac;
+  --aqi-good-solid: #16a34a;
+
+  --aqi-moderate-bg: #fef9c3;
+  --aqi-moderate-fg: #713f12;
+  --aqi-moderate-border: #fde047;
+  --aqi-moderate-solid: #ca8a04;
+
+  --aqi-sensitive-bg: #ffedd5;
+  --aqi-sensitive-fg: #7c2d12;
+  --aqi-sensitive-border: #fdba74;
+  --aqi-sensitive-solid: #ea580c;
+
+  --aqi-unhealthy-bg: #fee2e2;
+  --aqi-unhealthy-fg: #7f1d1d;
+  --aqi-unhealthy-border: #fca5a5;
+  --aqi-unhealthy-solid: #dc2626;
+
+  --aqi-very-unhealthy-bg: #f3e8ff;
+  --aqi-very-unhealthy-fg: #581c87;
+  --aqi-very-unhealthy-border: #d8b4fe;
+  --aqi-very-unhealthy-solid: #9333ea;
+
+  --aqi-hazardous-bg: #fce7f3;
+  --aqi-hazardous-fg: #701a45;
+  --aqi-hazardous-border: #f9a8d4;
+  --aqi-hazardous-solid: #be185d;
+
+  --aqi-unavailable-bg: #e2e8f0;
+  --aqi-unavailable-fg: #334155;
+  --aqi-unavailable-border: #cbd5e1;
+  --aqi-unavailable-solid: #64748b;
+
+  /* Reactive ambient default */
+  --aqi-ambient: #14b8a6;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 450ms;
+
+  --max-width: 1240px;
+}
+
+/* ── Dark Mode (Ref 2: Deep Obsidian Slate + Warm Stone Cutouts + Editorial Orbital HUD) ── */
+[data-theme='dark'] {
+  --bg-canvas: #141618;
+  --bg-canvas-accent: rgba(45, 212, 191, 0.06);
+  --bento-frame: #202326;
+  --bento-frame-alt: #282c30;
+  --bento-frame-border: rgba(230, 226, 214, 0.14);
+  --bento-frame-text: #f1efe8;
+  --bento-frame-muted: #a6a398;
+
+  --surface-card: #1a1d20;
+  --surface-elevated: #25292d;
+  --surface-tint: #2d3136;
+  --surface-glass: rgba(32, 35, 38, 0.86);
+  --surface-glass-border: rgba(230, 226, 214, 0.14);
+
+  --text-primary: #f1efe8;
+  --text-secondary: #c7c4b8;
+  --text-tertiary: #8f8c82;
+  --text-inverse: #141618;
+
+  --border-subtle: rgba(230, 226, 214, 0.12);
+  --border-strong: rgba(230, 226, 214, 0.25);
+  --wireframe-light: rgba(230, 226, 214, 0.14);
+  --wireframe-dark: rgba(230, 226, 214, 0.16);
+
+  --accent-primary: #e6e2d6;
+  --accent-secondary: #2dd4bf;
+  --accent-glow: #2dd4bf;
+
+  --shadow-bento: 0 20px 44px -16px rgba(0, 0, 0, 0.55), 0 4px 12px rgba(0, 0, 0, 0.35);
+  --shadow-cutout: 0 12px 28px -10px rgba(0, 0, 0, 0.48), 0 2px 6px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+
+  --aqi-good-bg: rgba(22, 163, 74, 0.18);
+  --aqi-good-fg: #86efac;
+  --aqi-good-border: rgba(134, 239, 172, 0.38);
+
+  --aqi-moderate-bg: rgba(202, 138, 4, 0.2);
+  --aqi-moderate-fg: #fde047;
+  --aqi-moderate-border: rgba(253, 224, 71, 0.38);
+
+  --aqi-sensitive-bg: rgba(234, 88, 12, 0.2);
+  --aqi-sensitive-fg: #fdba74;
+  --aqi-sensitive-border: rgba(253, 186, 116, 0.38);
+
+  --aqi-unhealthy-bg: rgba(220, 38, 38, 0.22);
+  --aqi-unhealthy-fg: #fca5a5;
+  --aqi-unhealthy-border: rgba(252, 165, 165, 0.4);
+
+  --aqi-very-unhealthy-bg: rgba(147, 51, 234, 0.22);
+  --aqi-very-unhealthy-fg: #d8b4fe;
+  --aqi-very-unhealthy-border: rgba(216, 180, 254, 0.4);
+
+  --aqi-hazardous-bg: rgba(190, 24, 93, 0.24);
+  --aqi-hazardous-fg: #f9a8d4;
+  --aqi-hazardous-border: rgba(249, 168, 212, 0.4);
+
+  --aqi-unavailable-bg: rgba(100, 116, 139, 0.2);
+  --aqi-unavailable-fg: #cbd5e1;
+  --aqi-unavailable-border: rgba(203, 213, 225, 0.3);
+}
