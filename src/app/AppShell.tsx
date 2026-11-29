@@ -7,6 +7,9 @@ export function AppShell() {
 
   return (
     <div className="app-shell">
+      <a href="#main-content" className="skip-link">
+        Skip to main content
+      </a>
       <div className="ambient-sunlight" aria-hidden="true" />
 
       <header className="app-header-wrap">
@@ -47,7 +50,7 @@ export function AppShell() {
         </div>
       </header>
 
-      <main className="app-main">
+      <main id="main-content" className="app-main" tabIndex={-1}>
         <Outlet />
       </main>
 

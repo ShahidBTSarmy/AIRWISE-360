@@ -11,6 +11,29 @@
   position: relative;
 }
 
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 8px;
+  z-index: 100;
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--bento-frame);
+  color: var(--bento-frame-text);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 12px;
+}
+
+.member-title-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
 /* Sunlit Diagonal Ambient Backdrop (Ref 1 inspired) */
 .ambient-sunlight {
   position: fixed;

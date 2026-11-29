@@ -108,7 +108,7 @@ export function AirQualityOverview({
           />
         </div>
 
-        <div className="bento-cutout-card">
+        <div className="bento-cutout-card" aria-live="polite">
           <div className="cutout-kicker">3-Second Safety Verdict</div>
           <h2 className="cutout-headline">{interpretation.healthImplication}</h2>
 
