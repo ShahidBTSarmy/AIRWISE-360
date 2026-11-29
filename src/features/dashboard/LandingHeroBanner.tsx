@@ -35,10 +35,15 @@ export function LandingHeroBanner({
   return (
     <section className="bento-frame landing-hero-bento" aria-label="AIRWISE 360 Overview">
       <div className="landing-hero-top">
-        <span className="micro-sticker">
-          <Sparkles size={12} aria-hidden="true" />
-          INTELLIGENT CLEAN-AIR OPERATING SYSTEM
-        </span>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', alignItems: 'center' }}>
+          <span className="micro-sticker">
+            <Sparkles size={12} aria-hidden="true" />
+            INTELLIGENT CLEAN-AIR OPERATING SYSTEM
+          </span>
+          <span className="micro-sticker">
+            Developed by Shahid Pasha
+          </span>
+        </div>
         <button
           type="button"
           className="circle-action-btn"

@@ -54,7 +54,7 @@ export function AppShell() {
       <footer className="app-footer">
         <div className="app-footer-inner">
           <span>
-            <strong>AIRWISE 360</strong> · Data powered by Open-Meteo Air Quality (CAMS), Open-Meteo Weather &amp; Geocoding, and optional OpenAQ v3 ground stations.
+            <strong>AIRWISE 360</strong> · Developed by <strong>Shahid Pasha</strong> · Data powered by Open-Meteo Air Quality (CAMS), Open-Meteo Weather &amp; Geocoding, and optional OpenAQ v3 ground stations.
           </span>
           <span>
             Modeled atmospheric forecasts (~11–40 km grid) kept distinct from physical station telemetry.
