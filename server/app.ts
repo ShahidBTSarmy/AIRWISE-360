@@ -23,8 +23,14 @@ function applyCorsHeaders(
   if (!origin) {
     return true
   }
+  const host = req.headers.host
+  const isSameHost =
+    Boolean(host) &&
+    (origin === `https://${host}` || origin === `http://${host}`)
   const isAllowed =
-    allowedOrigins.includes('*') || allowedOrigins.includes(origin)
+    isSameHost ||
+    allowedOrigins.includes('*') ||
+    allowedOrigins.includes(origin)
   if (!isAllowed) {
     return false
   }
